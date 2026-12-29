@@ -1,0 +1,55 @@
+#timetable {
+    margin-top: 40px;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+#timetable h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+.timetable-card {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.timetable-card input,
+.timetable-card select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+#add-time {
+    background: #5032b6;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+#timetable table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+#timetable th,
+#timetable td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+#timetable th {
+    background: #5032b6;
+    color: white;
+}
+.delete-time {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}

@@ -1,0 +1,95 @@
+header{
+    background-color: rgb(128, 0, 0);
+    color: rgb(252, 252, 252);
+    justify-content:space-between;
+    display: flex;
+    align-items: center;
+    height: 50px;
+    width: 100%;
+    top: 0;
+    left: 0;
+}
+main {
+    padding-top: 60px;
+}
+nav a{
+    color:rgb(252, 252, 252);
+    font-size: 20px;
+    text-decoration: none;
+    margin-right:20px;
+}
+nav a:hover{
+    color:rgb(99, 226, 116);
+}
+.dashboard-container{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+.card1{
+    background-color: rgb(162, 231, 252);
+    color: rgb(252, 252, 252);
+    width:150px;
+    height: 70px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+.card2{
+    background-color: rgb(147, 214, 141);
+    color: rgb(252, 252, 252);
+    width:150px;
+    height: 70px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+.card3{
+    background-color: rgb(252, 175, 162);
+    color: rgb(252, 252, 252);
+    width:150px;
+    height: 70px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+#timetable{
+    margin-top:50px;
+}
+.timetable-card{
+    display:flex;
+    color:rgb(0, 0, 0);
+    gap:200px;
+    padding: 20px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    text-align:center;
+    background-color: rgb(189, 189, 190);
+}
+#new-task3 {
+    width: 1310px;
+    height: 40px;
+    font-size: 18px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+#new-task4 {
+    width: 1310px;
+    height: 50px;
+    font-size: 18px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+button{
+    color:white;
+    background-color:rgb(79, 50, 182);
+}
+footer{
+    background-color: rgb(80, 77, 77);
+    color:white;
+    height:30px;
+    text-align :center;
+    padding:5px;
+}

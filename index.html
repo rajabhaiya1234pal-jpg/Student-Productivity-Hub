@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Productivity Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="task.css">
+    <link rel="stylesheet" href="mynotes.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="timetable.css">
+</head>
+<body>
+    <header>
+        <h1>Student Productivity Hub</h1>
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#tasks">Tasks</a>
+            <a href="#timetable">Timetable</a>
+            <a href="#notes">Notes</a>
+        </nav>
+    </header>
+   <div class="dashboard-container">
+    <div class="card1">
+        <h3>Total Tasks</h3>
+        <p>0</p>
+    </div>
+    <div class="card2">
+        <h3>Complete Tasks</h3>
+        <p>0</p>
+    </div>
+    <div class="card3">
+        <h3>Pending Tasks</h3>
+        <p>0</p>
+    </div>
+</div>
+        <!-- Tasks -->
+        <section id="tasks">
+            <h2>My Tasks</h2>
+            <div class="task-input">
+                <input type="text"id="new-task1"placeholder="Enter a new task...">
+                <button id="add-task">+ Add Task</button>
+            </div>
+            <ul class="task-list" id="task-list">
+                <li>
+                    <label>
+                        <input type="checkbox">
+                        <span>Complete DSA practice</span>
+                    </label>
+                    <button class="delete-task">Delete</button>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox">
+                        <span>Study MERN Stack</span>
+                    </label>
+                    <button class="delete-task">Delete</button>
+                </li>
+            </ul>
+        </section>
+        <!-- Timetable -->
+        <section id="timetable">
+            <h2>My Timetable</h2>
+            <div class="timetable-card">
+                <input type="text"
+                    id="subject"
+                    placeholder="Enter Subject">
+                <select id="day">
+                    <option value="">Select Day</option>
+                    <option>Monday</option>
+                    <option>Tuesday</option>
+                    <option>Wednesday</option>
+                    <option>Thursday</option>
+                    <option>Friday</option>
+                    <option>Saturday</option>
+                    <option>Sunday</option>
+                </select>
+                <input type="time" id="start-time">
+                <input type="time" id="end-time">
+                <button id="add-time">Add Timetable</button>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Subject</th>
+                        <th>Day</th>
+                        <th>Start Time</th>
+                        <th>End Time</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="time-list"></tbody>
+            </table>
+        </section>
+        <!-- Notes -->
+        <section id="notes">
+            <h2>My Notes</h2>
+            <div class="notes-card">
+                <input type="text"
+                    placeholder="Enter notes title..."
+                    id="new-task3">
+                <textarea placeholder="Write your notes here..."id="new-task4"></textarea>
+            </div>
+            <br>
+            <button>Save Notes</button>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer>
+        Student Productivity Hub | My study planner
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
